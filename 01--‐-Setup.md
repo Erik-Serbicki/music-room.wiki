@@ -1,3 +1,5 @@
+Link: https://www.youtube.com/watch?v=JD-age0BPVo&list=PLzMcBGfZo4-kCLWnGmK0jUBmGLaJxvi4j&index=1
+
 ### Setup - virtualenv
 Make sure to have Python installed, and create a new folder in File Explorer. In VSCode, right click in the explorer, and select "Add Folder to Workspace". Add the new folder you created, I called mine "Django Course". VSCode should detect your Python version, if it doesn't you can follow these steps: press CTRL+SHIFT+P, to open the search menu, and search for 'intepreter'. Select 'Python:Select Interpreter', choose the project directory, and the version of Python.
 
