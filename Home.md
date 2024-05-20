@@ -1,6 +1,6 @@
 # Music Controller Web App Tutorial - From Tech With Tim
 
-My notes based on Tech with Tim's awesome tutorial series and GitHub repo. I use functional components for react instead of class based, but everything else is essentially the same as the original. Here, I outline all the steps I followed, down to the most basic and detailed instructions. I used Python version 3.10.6, and my system is Windows 10. My IDE is VSCode.
+My notes based on Tech with Tim's awesome tutorial series and GitHub repo. I use functional components for React instead of class based, but everything else is essentially the same as the original. Here, I outline all the steps I followed, down to the most basic and detailed instructions. I used Python version 3.10.6, and my system is Windows 10. My IDE is VSCode.
 
 I recommend DO NOT READ THIS, and go watch the series on YouTube instead. The main difference is in the react specific portions, I use functional components instead of class based ones. For rest of the project, I believe Tim's explanation to be much better than mine. That being said, if you would like to just read it here, I will try to explain what I do, and if I do anything different than Tim, I will be sure to explain why.
 
