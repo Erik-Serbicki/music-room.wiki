@@ -40,7 +40,7 @@ pip install virtualenv
 
 to install the virtual environment package. I used virtualenv because I prefer it over the default venv. We are using a virtual enviroment to keep all our packages in one place, without installing them directly onto our system.
 
-To create a cirtual environment, type
+To create a virtual environment, type
 
 ```bash
 virtualenv venv
